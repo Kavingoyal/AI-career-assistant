@@ -1,5 +1,5 @@
 # V1 minimal dependencies — AI Career & Interview Agent
-streamlit
-google-genai
-python-dotenv
-pytest
+streamlit==1.69.0
+google-genai==3.12.0
+python-dotenv==1.2.4
+pytest==9.2.0
